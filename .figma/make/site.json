@@ -1,0 +1,10 @@
+{
+  "description": "Plataforma educativa de SST para equipos de SoftSolutions S.A.S., con contenido interactivo sobre riesgos, prevención, legislación y bienestar laboral.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
